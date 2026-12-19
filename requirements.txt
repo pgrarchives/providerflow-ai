@@ -13,3 +13,5 @@ google-cloud-aiplatform
 # PostgreSQL database driver and ORM
 SQLAlchemy
 pg8000
+# Data migration utility
+pandas
