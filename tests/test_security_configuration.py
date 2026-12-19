@@ -14,8 +14,7 @@ class ConfigurationTests(unittest.TestCase):
         migration = (ROOT / 'migrate_data.py').read_text()
         self.assertIn('DB_PASS = os.environ["DB_PASS"]', migration)
         example = (ROOT / '.env.example').read_text()
-        self.assertIn('DB_PASS=
-', example)
+        self.assertIn('DB_PASS=', example.splitlines())
 
 if __name__ == '__main__':
     unittest.main()
